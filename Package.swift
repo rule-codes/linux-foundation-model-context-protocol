@@ -18,7 +18,7 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/rule-codes/json-rpc-standard",
+            url: "https://github.com/rule-codes/jsonrpc-org-json-rpc",
             branch: "main"
         ),
         .package(url: "https://github.com/rule-codes/ietf-rfc-8259", branch: "main"),
@@ -27,7 +27,7 @@ let package = Package(
         .target(
             name: "Model Context Protocol",
             dependencies: [
-                .product(name: "JSON RPC Standard", package: "json-rpc-standard"),
+                .product(name: "JSON RPC Standard", package: "jsonrpc-org-json-rpc"),
                 .product(name: "RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
@@ -35,7 +35,7 @@ let package = Package(
             name: "Model Context Protocol Tests",
             dependencies: [
                 .target(name: "Model Context Protocol"),
-                .product(name: "JSON RPC Standard", package: "json-rpc-standard"),
+                .product(name: "JSON RPC Standard", package: "jsonrpc-org-json-rpc"),
                 .product(name: "RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
