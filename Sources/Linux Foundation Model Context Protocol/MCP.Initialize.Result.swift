@@ -1,16 +1,16 @@
 public import RFC_8259
 
-extension MCP.Initialize {
+extension LinuxFoundation.ModelContextProtocol.Initialize {
     public struct Result: Sendable, Hashable {
-        public var protocolVersion: MCP.Version
-        public var capabilities: MCP.Capabilities
-        public var serverInfo: MCP.Implementation
+        public var protocolVersion: LinuxFoundation.ModelContextProtocol.Version
+        public var capabilities: LinuxFoundation.ModelContextProtocol.Capabilities
+        public var serverInfo: LinuxFoundation.ModelContextProtocol.Implementation
         public var instructions: String?
 
         public init(
-            protocolVersion: MCP.Version,
-            capabilities: MCP.Capabilities,
-            serverInfo: MCP.Implementation,
+            protocolVersion: LinuxFoundation.ModelContextProtocol.Version,
+            capabilities: LinuxFoundation.ModelContextProtocol.Capabilities,
+            serverInfo: LinuxFoundation.ModelContextProtocol.Implementation,
             instructions: String? = nil
         ) {
             self.protocolVersion = protocolVersion
@@ -21,10 +21,10 @@ extension MCP.Initialize {
     }
 }
 
-extension MCP.Initialize.Result {
+extension LinuxFoundation.ModelContextProtocol.Initialize.Result {
     public var value: IETF.RFC.`8259`.Value {
         var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("protocolVersion", .string(protocolVersion.rawValue)),
+            ("protocolVersion", protocolVersion.value),
             ("capabilities", capabilities.value),
             ("serverInfo", serverInfo.value),
         ]

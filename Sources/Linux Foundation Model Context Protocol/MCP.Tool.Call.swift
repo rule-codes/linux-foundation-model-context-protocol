@@ -1,7 +1,7 @@
 public import JSON_RPC_Standard
 public import RFC_8259
 
-extension MCP.Tool {
+extension LinuxFoundation.ModelContextProtocol.Tool {
     public struct Call: Sendable, Hashable {
         public var name: String
         public var arguments: IETF.RFC.`8259`.Object
@@ -13,7 +13,7 @@ extension MCP.Tool {
     }
 }
 
-extension MCP.Tool.Call {
+extension LinuxFoundation.ModelContextProtocol.Tool.Call {
     public init(_ params: IETF.RFC.`8259`.Value?) throws(JSON_RPC.Error) {
         guard let name = params?["name"]?.string else {
             throw JSON_RPC.Error(code: .invalidParams, message: "missing tool name")

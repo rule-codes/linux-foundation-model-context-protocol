@@ -1,13 +1,13 @@
 public import RFC_8259
 
-extension MCP {
+extension LinuxFoundation.ModelContextProtocol {
     public struct Tool: Sendable, Hashable {
         public var name: String
         public var title: String?
         public var description: String?
         public var inputSchema: IETF.RFC.`8259`.Value
         public var outputSchema: IETF.RFC.`8259`.Value?
-        public var annotations: MCP.Tool.Annotations?
+        public var annotations: LinuxFoundation.ModelContextProtocol.Tool.Annotations?
 
         public init(
             name: String,
@@ -15,7 +15,7 @@ extension MCP {
             description: String? = nil,
             inputSchema: IETF.RFC.`8259`.Value,
             outputSchema: IETF.RFC.`8259`.Value? = nil,
-            annotations: MCP.Tool.Annotations? = nil
+            annotations: LinuxFoundation.ModelContextProtocol.Tool.Annotations? = nil
         ) {
             self.name = name
             self.title = title
@@ -27,7 +27,7 @@ extension MCP {
     }
 }
 
-extension MCP.Tool {
+extension LinuxFoundation.ModelContextProtocol.Tool {
     public var value: IETF.RFC.`8259`.Value {
         var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [("name", .string(name))]
         if let title { members.append(("title", .string(title))) }

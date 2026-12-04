@@ -1,16 +1,16 @@
 public import RFC_8259
 
-extension MCP {
+extension LinuxFoundation.ModelContextProtocol {
     public struct Capabilities: Sendable, Hashable {
-        public var tools: MCP.Capabilities.Tools?
+        public var tools: LinuxFoundation.ModelContextProtocol.Capabilities.Tools?
 
-        public init(tools: MCP.Capabilities.Tools? = nil) {
+        public init(tools: LinuxFoundation.ModelContextProtocol.Capabilities.Tools? = nil) {
             self.tools = tools
         }
     }
 }
 
-extension MCP.Capabilities {
+extension LinuxFoundation.ModelContextProtocol.Capabilities {
     public var value: IETF.RFC.`8259`.Value {
         var members: [(key: String, value: IETF.RFC.`8259`.Value)] = []
         if let tools { members.append(("tools", tools.value)) }

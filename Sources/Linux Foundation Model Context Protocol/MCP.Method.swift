@@ -1,4 +1,4 @@
-extension MCP {
+extension LinuxFoundation.ModelContextProtocol {
     public struct Method: RawRepresentable, Sendable, Hashable {
         public var rawValue: String
 
@@ -8,7 +8,7 @@ extension MCP {
     }
 }
 
-extension MCP.Method {
+extension LinuxFoundation.ModelContextProtocol.Method {
     public static let initialize = Self(rawValue: "initialize")
     public static let initialized = Self(rawValue: "notifications/initialized")
     public static let ping = Self(rawValue: "ping")

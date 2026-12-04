@@ -12,8 +12,8 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "Model Context Protocol",
-            targets: ["Model Context Protocol"]
+            name: "Linux Foundation Model Context Protocol",
+            targets: ["Linux Foundation Model Context Protocol"]
         )
     ],
     dependencies: [
@@ -25,16 +25,16 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "Model Context Protocol",
+            name: "Linux Foundation Model Context Protocol",
             dependencies: [
                 .product(name: "JSON RPC Standard", package: "jsonrpc-org-json-rpc"),
                 .product(name: "RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
         .testTarget(
-            name: "Model Context Protocol Tests",
+            name: "Linux Foundation Model Context Protocol Tests",
             dependencies: [
-                .target(name: "Model Context Protocol"),
+                .target(name: "Linux Foundation Model Context Protocol"),
                 .product(name: "JSON RPC Standard", package: "jsonrpc-org-json-rpc"),
                 .product(name: "RFC 8259", package: "ietf-rfc-8259"),
             ]

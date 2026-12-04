@@ -1,13 +1,13 @@
 public import RFC_8259
 
-extension MCP.Tool.Call {
+extension LinuxFoundation.ModelContextProtocol.Tool.Call {
     public struct Result: Sendable, Hashable {
-        public var content: [MCP.Content]
+        public var content: [LinuxFoundation.ModelContextProtocol.Content]
         public var structuredContent: IETF.RFC.`8259`.Value?
         public var isError: Bool
 
         public init(
-            content: [MCP.Content],
+            content: [LinuxFoundation.ModelContextProtocol.Content],
             structuredContent: IETF.RFC.`8259`.Value? = nil,
             isError: Bool = false
         ) {
@@ -18,7 +18,7 @@ extension MCP.Tool.Call {
     }
 }
 
-extension MCP.Tool.Call.Result {
+extension LinuxFoundation.ModelContextProtocol.Tool.Call.Result {
     public var value: IETF.RFC.`8259`.Value {
         var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
             ("content", .array(IETF.RFC.`8259`.Array(content.map(\.value))))

@@ -1,6 +1,6 @@
 public import RFC_8259
 
-extension MCP {
+extension LinuxFoundation.ModelContextProtocol {
     public struct Implementation: Sendable, Hashable {
         public var name: String
         // swift-linter:disable:next raw concept
@@ -18,7 +18,7 @@ extension MCP {
     }
 }
 
-extension MCP.Implementation {
+extension LinuxFoundation.ModelContextProtocol.Implementation {
     public var value: IETF.RFC.`8259`.Value {
         var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
             ("name", .string(name)), ("version", .string(version)),
