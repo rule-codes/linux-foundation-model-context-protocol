@@ -1,4 +1,4 @@
-public import RFC_8259
+public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol {
     public struct Capabilities: Sendable, Hashable {

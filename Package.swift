@@ -27,16 +27,16 @@ let package = Package(
         .target(
             name: "Linux Foundation Model Context Protocol",
             dependencies: [
-                .product(name: "JSON RPC Standard", package: "jsonrpc-org-json-rpc"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "JSONRPC JSON RPC", package: "jsonrpc-org-json-rpc"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
         .testTarget(
             name: "Linux Foundation Model Context Protocol Tests",
             dependencies: [
                 .target(name: "Linux Foundation Model Context Protocol"),
-                .product(name: "JSON RPC Standard", package: "jsonrpc-org-json-rpc"),
-                .product(name: "RFC 8259", package: "ietf-rfc-8259"),
+                .product(name: "JSONRPC JSON RPC", package: "jsonrpc-org-json-rpc"),
+                .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
             ]
         ),
     ],
