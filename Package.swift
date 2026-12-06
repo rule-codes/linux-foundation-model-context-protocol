@@ -17,6 +17,7 @@ let package = Package(
         )
     ],
     dependencies: [
+        .package(url: "https://github.com/rule-codes/linux-foundation", branch: "main"),
         .package(
             url: "https://github.com/rule-codes/jsonrpc-org-json-rpc",
             branch: "main"
@@ -27,6 +28,7 @@ let package = Package(
         .target(
             name: "Linux Foundation Model Context Protocol",
             dependencies: [
+                .product(name: "Linux Foundation", package: "linux-foundation"),
                 .product(name: "JSONRPC JSON RPC", package: "jsonrpc-org-json-rpc"),
                 .product(name: "IETF RFC 8259", package: "ietf-rfc-8259"),
             ]

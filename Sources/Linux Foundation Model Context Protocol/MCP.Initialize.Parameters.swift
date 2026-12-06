@@ -1,5 +1,5 @@
-public import JSONRPC_JSON_RPC
 public import IETF_RFC_8259
+public import JSONRPC_JSON_RPC
 
 extension LinuxFoundation.ModelContextProtocol.Initialize {
     public struct Parameters: Sendable, Hashable {
