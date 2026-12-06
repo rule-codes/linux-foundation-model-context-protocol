@@ -1,5 +1,5 @@
 public import IETF_RFC_8259
-public import JSONRPC_JSON_RPC
+public import JSON_RPC
 
 extension LinuxFoundation.ModelContextProtocol.Tool {
     public struct Call: Sendable, Hashable {
