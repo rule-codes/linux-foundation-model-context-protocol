@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol.Capabilities {
-    public struct Tools: Sendable, Hashable {
+    @frozen public struct Tools: Sendable, Hashable {
         public var listChanged: Bool
 
         public init(listChanged: Bool = false) {

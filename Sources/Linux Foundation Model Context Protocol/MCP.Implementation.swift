@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol {
-    public struct Implementation: Sendable, Hashable {
+    @frozen public struct Implementation: Sendable, Hashable {
         public var name: String
         // swift-linter:disable:next raw concept
         // REASON: MCP's Implementation.version is any string the implementer chooses, and the protocol doesn't constrain it to Version.Semantic or Version.Tools

@@ -1,3 +1,3 @@
 extension LinuxFoundation.ModelContextProtocol {
-    public enum Initialize {}
+    @frozen public enum Initialize {}
 }

@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol.Tool.List {
-    public struct Result: Sendable, Hashable {
+    @frozen public struct Result: Sendable, Hashable {
         public var tools: [LinuxFoundation.ModelContextProtocol.Tool]
         public var nextCursor: String?
 

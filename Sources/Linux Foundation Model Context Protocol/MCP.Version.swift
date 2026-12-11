@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol {
-    public struct Version: RawRepresentable, Sendable, Hashable {
+    @frozen public struct Version: RawRepresentable, Sendable, Hashable {
         public var rawValue: String
 
         public init(rawValue: String) {
@@ -27,7 +27,6 @@ extension LinuxFoundation.ModelContextProtocol.Version {
 }
 
 extension LinuxFoundation.ModelContextProtocol.Version: Comparable {
-    /// Versions are `YYYY-MM-DD` dates, so the later date is the greater version.
     public static func < (lhs: LinuxFoundation.ModelContextProtocol.Version, rhs: LinuxFoundation.ModelContextProtocol.Version) -> Bool {
         lhs.rawValue < rhs.rawValue
     }

@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol.Initialize {
-    public struct Result: Sendable, Hashable {
+    @frozen public struct Result: Sendable, Hashable {
         public var protocolVersion: LinuxFoundation.ModelContextProtocol.Version
         public var capabilities: LinuxFoundation.ModelContextProtocol.Capabilities
         public var serverInfo: LinuxFoundation.ModelContextProtocol.Implementation

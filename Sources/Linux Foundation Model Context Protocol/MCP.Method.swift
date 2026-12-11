@@ -1,5 +1,5 @@
 extension LinuxFoundation.ModelContextProtocol {
-    public struct Method: RawRepresentable, Sendable, Hashable {
+    @frozen public struct Method: RawRepresentable, Sendable, Hashable {
         public var rawValue: String
 
         public init(rawValue: String) {

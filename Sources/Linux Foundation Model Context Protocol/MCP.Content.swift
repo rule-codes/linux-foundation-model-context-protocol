@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol {
-    public enum Content: Sendable, Hashable {
+    @frozen public enum Content: Sendable, Hashable {
         case text(String)
     }
 }

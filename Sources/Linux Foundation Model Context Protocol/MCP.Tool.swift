@@ -1,7 +1,7 @@
 public import IETF_RFC_8259
 
 extension LinuxFoundation.ModelContextProtocol {
-    public struct Tool: Sendable, Hashable {
+    @frozen public struct Tool: Sendable, Hashable {
         public var name: String
         public var title: String?
         public var description: String?
