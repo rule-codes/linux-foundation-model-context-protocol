@@ -20,9 +20,9 @@ extension LinuxFoundation.ModelContextProtocol.Tool.Call {
 
 extension LinuxFoundation.ModelContextProtocol.Tool.Call.Result {
     public var value: IETF.RFC.`8259`.Value {
-        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("content", .array(IETF.RFC.`8259`.Array(content.map(\.value))))
-        ]
+        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = []
+        members.reserveCapacity(3)
+        members.append(("content", .array(IETF.RFC.`8259`.Array(content.map(\.value)))))
         if let structuredContent { members.append(("structuredContent", structuredContent)) }
         members.append(("isError", .bool(isError)))
         return .object(IETF.RFC.`8259`.Object(members))

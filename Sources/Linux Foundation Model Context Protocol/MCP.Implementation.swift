@@ -20,9 +20,10 @@ extension LinuxFoundation.ModelContextProtocol {
 
 extension LinuxFoundation.ModelContextProtocol.Implementation {
     public var value: IETF.RFC.`8259`.Value {
-        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("name", .string(name)), ("version", .string(version)),
-        ]
+        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = []
+        members.reserveCapacity(3)
+        members.append(("name", .string(name)))
+        members.append(("version", .string(version)))
         if let title { members.append(("title", .string(title))) }
         return .object(IETF.RFC.`8259`.Object(members))
     }

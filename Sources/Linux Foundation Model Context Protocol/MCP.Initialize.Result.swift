@@ -23,11 +23,11 @@ extension LinuxFoundation.ModelContextProtocol.Initialize {
 
 extension LinuxFoundation.ModelContextProtocol.Initialize.Result {
     public var value: IETF.RFC.`8259`.Value {
-        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("protocolVersion", protocolVersion.value),
-            ("capabilities", capabilities.value),
-            ("serverInfo", serverInfo.value),
-        ]
+        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = []
+        members.reserveCapacity(4)
+        members.append(("protocolVersion", protocolVersion.value))
+        members.append(("capabilities", capabilities.value))
+        members.append(("serverInfo", serverInfo.value))
         if let instructions { members.append(("instructions", .string(instructions))) }
         return .object(IETF.RFC.`8259`.Object(members))
     }

@@ -14,9 +14,9 @@ extension LinuxFoundation.ModelContextProtocol.Tool.List {
 
 extension LinuxFoundation.ModelContextProtocol.Tool.List.Result {
     public var value: IETF.RFC.`8259`.Value {
-        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = [
-            ("tools", .array(IETF.RFC.`8259`.Array(tools.map(\.value))))
-        ]
+        var members: [(key: String, value: IETF.RFC.`8259`.Value)] = []
+        members.reserveCapacity(2)
+        members.append(("tools", .array(IETF.RFC.`8259`.Array(tools.map(\.value)))))
         if let nextCursor { members.append(("nextCursor", .string(nextCursor))) }
         return .object(IETF.RFC.`8259`.Object(members))
     }
